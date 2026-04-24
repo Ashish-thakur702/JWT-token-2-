@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JWT Secure Portal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI';
+            background: linear-gradient(135deg, #1f4037, #99f2c8);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            width: 320px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 8px;
+        }
+
+        button {
+            width: 95%;
+            padding: 10px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #00c9a7;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #00a98f;
+        }
+
+        .small-btn {
+            background: #ff7675;
+        }
+
+        .output {
+            margin-top: 15px;
+            font-size: 13px;
+            word-wrap: break-word;
+            text-align: left;
+        }
+
+        .token-box {
+            background: rgba(0,0,0,0.3);
+            padding: 8px;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-size: 11px;
+        }
+
+        .role {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #ffeaa7;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>🔐 Secure Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <div class="role" id="role"></div>
+
+    <hr>
+
+    <button onclick="accessStudent()">🎓 Student</button>
+    <button onclick="accessFaculty()">👨‍🏫 Faculty</button>
+    <button class="small-btn" onclick="logout()">🚪 Logout</button>
+
+    <div class="output" id="output"></div>
+    <div class="token-box" id="tokenBox"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
